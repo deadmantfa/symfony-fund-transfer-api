@@ -1,6 +1,6 @@
 # Fund Transfer API
 
-A secure, production-ready Symfony API for transferring funds between accounts. Built as a homework assignment to demonstrate scalable financial system design.
+A secure, production-ready Symfony API for transferring funds between accounts. Built to demonstrate scalable financial system design.
 
 ---
 
